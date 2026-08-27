@@ -1,18 +1,23 @@
 # Etch-a-Sketch
-- This is a small sketch program.
 
-Instructions for using this web program.
-- Click on the Enter a layout button.
-- A window will pop up and ask you to enter the size of the layout.
-- When entered a grid of circles together will be displayed on main page.
-- Next you will use your cursor to hover over the circles you want to be colored.
-- you can continue hovering until the pattern you want is draw and completed
+This is a small web-based drawing program.
 
-STRUGGLES FACED WHEN BUILDING
-- Faced an issue when creating new grid layouts whenever a user enters a new layout number.
-- Faced an issue when using the flex displace in css.
-- Faced an issue desingning the flex for the container, row and columns.
+## How to Use
 
-SOLUTIONS
-- used the function  "newDiv.replaceChildren();" to erase the old grid before creating a new one.
-- used nested css structure to implement css changes on rows and columns individually.
+- Click the button to create a grid.
+- Enter the desired grid size when prompted.
+- A grid of cells will appear on the page.
+- Move your cursor over the cells to color them.
+- Continue drawing until your pattern is complete.
+
+## Challenges
+
+- Replacing the existing grid when the user enters a new grid size.
+- Using flexbox to position the container, columns, rows, and cells.
+- Styling the rows and columns individually.
+
+## Solutions
+
+- Used `newDiv.replaceChildren()` to remove the old grid before creating a new one.
+- Used nested CSS selectors to style the rows, columns, and cells separately.
+
