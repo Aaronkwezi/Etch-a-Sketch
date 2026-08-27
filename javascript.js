@@ -3,7 +3,8 @@ const buttonDiv = document.querySelector(".game");
 newDiv.className="newDiv";
 const gridSpace = document.querySelector(".container");
 const resetButton = document.createElement("button");
-resetButton.textContent="RESET LAYOUT";
+resetButton.textContent="ENTER A LAYOUT";
+resetButton.style.color="blue";
 buttonDiv.appendChild(resetButton);
 
 
